@@ -1,0 +1,16 @@
+Origin: Galaxy-BloxYT
+Label: Galaxian
+Suite: stable
+Version: 0.0.3
+Date: Thu, 31 Dec 2026 00:41:31 GMT
+Architectures: all aarch64 arm i686 x86_64
+Description: Official Galaxian APT Repository
+MD5Sum:
+ 9c879124be135af1638db5b685e27bcb 404 Packages
+ e5c850bdad6ecbd2b2e8fcd5418c4dbd 313 Packages.gz
+SHA256:
+ 3a8d13f3733dea6f17fcdeeb102f239e04dfba9e21a09cebecc9c7173ce7a80c 404 Packages
+ 8886d3399f0e528e413fd77ab03e788b8d52c7faf8c9811df49a150333ae0595 313 Packages.gz
+SHA512:
+ 5731ad5de816b50fd6929b7e6bc51f80c15fb098ae06b11f33546a39e5c2460f963c96695d94554c9e8fba7116cff76008dbf8ac5f41bc75df2e38924d15fc9a 404 Packages
+ 613253b5927da7d776f75a5cc706c4a29bb19695347e21160d4a649ad67b21d228dd0d3aa75219ed25126f3dc707b85c1a9955729096fcdd1ca3aa59032b624e 313 Packages.gz

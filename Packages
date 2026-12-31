@@ -1,0 +1,14 @@
+Package: galaxian
+Version: 0.0.3
+Architecture: all
+Maintainer: Galaxian Project
+Depends: python, lua54
+Section: devel
+Priority: optional
+Description: Galaxian programming language
+ Transpilador para Lua com sintaxe em portugues brasileiro.
+Filename: pool/galaxian_0.0.3_all.deb
+Size: 2184
+MD5sum: 0f697e8ce8e3371d21841519a8a78f36
+SHA256: b2aa6e9943a2db761436a75c39e6509e6aac871faa987cda5884811c6d4aca26
+
